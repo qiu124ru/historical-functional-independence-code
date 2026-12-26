@@ -1,7 +1,6 @@
 # Historical differences in functional independence across ageing populations
 
-Version 1.0.0 — 18 September 2026
-
+Version 1.0.1 — 26 December 2026
 This repository contains the statistical analysis code and aggregate figure source data for the multicohort study of historical differences in late-life functional independence, intrinsic capacity and limitation severity. It is organized to match the final manuscript Results rather than the internal research-question labels used during development.
 
 ## Scientific scope
