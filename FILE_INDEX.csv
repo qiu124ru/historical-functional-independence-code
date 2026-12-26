@@ -4,7 +4,7 @@ CITATION.cff,documentation,Repository documentation or configuration,1373
 CODE_AVAILABILITY.md,documentation,Manuscript-ready Code availability statements,1031
 DATA_REQUIREMENTS.md,documentation,"Dataset products, versions and access requirements",2834
 LICENSE,license,MIT License for the project code.,1068
-README.md,documentation,Repository overview and reproducibility boundaries,6224
+README.md,documentation,Repository overview and reproducibility boundaries,8489
 RUNTIME_VERSIONS.txt,documentation,Repository documentation or configuration,316
 RUN_ORDER.md,documentation,Canonical scientific execution order,5912
 VERSION,documentation,Repository documentation or configuration,6
