@@ -1,0 +1,9 @@
+Analysis environment
+====================
+
+R: 4.5.1
+Python: 3.12.14
+
+The original completed environment did not retain a reliable complete package lockfile.
+Required package names are specified in install_R_packages.R and requirements.txt.
+New executions should archive R sessionInfo() and Python pip freeze output.

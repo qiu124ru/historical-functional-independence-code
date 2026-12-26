@@ -1,0 +1,85 @@
+path,category,description,size_bytes
+.gitignore,repository support,Repository documentation or configuration,422
+CITATION.cff,documentation,Repository documentation or configuration,658
+CODE_AVAILABILITY.md,documentation,Manuscript-ready Code availability statements,1031
+DATA_REQUIREMENTS.md,documentation,"Dataset products, versions and access requirements",2834
+README.md,documentation,Repository overview and reproducibility boundaries,5489
+RUNTIME_VERSIONS.txt,documentation,Repository documentation or configuration,316
+RUN_ORDER.md,documentation,Canonical scientific execution order,5912
+VERSION,documentation,Repository documentation or configuration,6
+analysis/01_data_preparation/audit_ic_analysis_ready_v3.py,analysis code,"Python preparation, validation, reporting or verification script",2629
+analysis/01_data_preparation/build_analysis_dataset_v1.py,analysis code,"Python preparation, validation, reporting or verification script",46300
+analysis/01_data_preparation/build_analysis_ready_v3.py,analysis code,"Python preparation, validation, reporting or verification script",13540
+analysis/01_data_preparation/build_analysis_ready_v4_table1.py,analysis code,"Python preparation, validation, reporting or verification script",2840
+analysis/01_data_preparation/build_rq23_mi_inputs.py,analysis code,"Python preparation, validation, reporting or verification script",6128
+analysis/01_data_preparation/build_weight_harmonized.py,analysis code,"Python preparation, validation, reporting or verification script",10948
+analysis/01_data_preparation/extract_elsa_rq23_weights.py,analysis code,"Python preparation, validation, reporting or verification script",1334
+analysis/01_data_preparation/merge_weights_into_analysis_v2.py,analysis code,"Python preparation, validation, reporting or verification script",6861
+analysis/01_data_preparation/profile_inputs.py,analysis code,"Python preparation, validation, reporting or verification script",5969
+analysis/01_data_preparation/restandardize_weight_outputs.py,analysis code,"Python preparation, validation, reporting or verification script",1423
+analysis/01_data_preparation/validate_analysis_dataset_v1.py,analysis code,"Python preparation, validation, reporting or verification script",8789
+analysis/01_data_preparation/validate_analysis_ready_v3.py,analysis code,"Python preparation, validation, reporting or verification script",3916
+analysis/01_data_preparation/validate_rq23_mi_inputs.py,analysis code,"Python preparation, validation, reporting or verification script",1955
+analysis/01_data_preparation/validate_weight_harmonized.py,analysis code,"Python preparation, validation, reporting or verification script",2023
+analysis/02_table1_and_sample_flow/audit_table1_candidates.py,analysis code,"Python preparation, validation, reporting or verification script",4153
+analysis/02_table1_and_sample_flow/build_study_flow_diagrams.py,analysis code,"Python preparation, validation, reporting or verification script",7881
+analysis/02_table1_and_sample_flow/build_table1_rq1.py,analysis code,"Python preparation, validation, reporting or verification script",6935
+analysis/03_historical_differences/audit_rq1_age_functions.R,analysis code,R analysis or figure-generation script,1557
+analysis/03_historical_differences/build_figure1_v2.R,analysis code,R analysis or figure-generation script,13924
+analysis/03_historical_differences/extract_rq1_main.py,analysis code,"Python preparation, validation, reporting or verification script",570
+analysis/03_historical_differences/extract_rq1_sensitivity.py,analysis code,"Python preparation, validation, reporting or verification script",1200
+analysis/03_historical_differences/run_rq1_age_specific_marginal_contrasts.R,analysis code,R analysis or figure-generation script,13307
+analysis/03_historical_differences/run_rq1_gee_one.R,analysis code,R analysis or figure-generation script,1499
+analysis/03_historical_differences/run_rq1_glmm_one.R,analysis code,R analysis or figure-generation script,1370
+analysis/03_historical_differences/run_rq1_phenomenon_analysis.R,analysis code,R analysis or figure-generation script,6379
+analysis/03_historical_differences/run_rq1_sensitivity_analyses.R,analysis code,R analysis or figure-generation script,5891
+analysis/03_historical_differences/run_rq1_share_design_variance.R,analysis code,R analysis or figure-generation script,1818
+analysis/04_statistical_accounting/aggregate_rq2_domain_accounting.R,analysis code,R analysis or figure-generation script,4190
+analysis/04_statistical_accounting/audit_and_aggregate_rq2.R,analysis code,R analysis or figure-generation script,3857
+analysis/04_statistical_accounting/build_rq2_analysis_bundle.py,analysis code,"Python preparation, validation, reporting or verification script",7806
+analysis/04_statistical_accounting/extract_results7_input.py,analysis code,"Python preparation, validation, reporting or verification script",1470
+analysis/04_statistical_accounting/plot_figure2_statistical_accounting_v2.R,analysis code,R analysis or figure-generation script,8409
+analysis/04_statistical_accounting/run_results7_complete_case_sensitivity.R,analysis code,R analysis or figure-generation script,2377
+analysis/04_statistical_accounting/run_results7_social_composition_mi.R,analysis code,R analysis or figure-generation script,8237
+analysis/04_statistical_accounting/run_rq2_complete_case.R,analysis code,R analysis or figure-generation script,4551
+analysis/04_statistical_accounting/run_rq2_domain_accounting.R,analysis code,R analysis or figure-generation script,9260
+analysis/04_statistical_accounting/run_rq2_mi_analysis.R,analysis code,R analysis or figure-generation script,10268
+analysis/05_ic_function_modification/aggregate_rq3_composite.R,analysis code,R analysis or figure-generation script,1149
+analysis/05_ic_function_modification/aggregate_rq3_domains.R,analysis code,R analysis or figure-generation script,756
+analysis/05_ic_function_modification/aggregate_rq3_nonlinear_mi.R,analysis code,R analysis or figure-generation script,1421
+analysis/05_ic_function_modification/build_figure3_historical_stability_final.R,analysis code,R analysis or figure-generation script,5351
+analysis/05_ic_function_modification/build_rq3_analysis_bundle.py,analysis code,"Python preparation, validation, reporting or verification script",8752
+analysis/05_ic_function_modification/run_results5_heterogeneity.R,analysis code,R analysis or figure-generation script,6791
+analysis/05_ic_function_modification/run_rq3_composite_mi_analysis.R,analysis code,R analysis or figure-generation script,7280
+analysis/05_ic_function_modification/run_rq3_composite_sensitivity.R,analysis code,R analysis or figure-generation script,3566
+analysis/05_ic_function_modification/run_rq3_domain_mi_analysis.R,analysis code,R analysis or figure-generation script,4640
+analysis/05_ic_function_modification/run_rq3_nonlinear_mi_analysis.R,analysis code,R analysis or figure-generation script,6444
+analysis/06_limitation_distribution/build_figure4_distributional_change.R,analysis code,R analysis or figure-generation script,7877
+analysis/06_limitation_distribution/extract_rq6_severity_input.py,analysis code,"Python preparation, validation, reporting or verification script",1431
+analysis/06_limitation_distribution/run_rq6_distribution_analysis.R,analysis code,R analysis or figure-generation script,4206
+analysis/06_limitation_distribution/run_rq6_severity_analysis.R,analysis code,R analysis or figure-generation script,6329
+analysis/07_population_configurations/build_figure5_population_configurations.R,analysis code,R analysis or figure-generation script,8700
+analysis/08_sensitivity/build_final_sensitivity_outputs.py,analysis code,"Python preparation, validation, reporting or verification script",11697
+analysis/08_sensitivity/run_final_missing_sensitivity.R,analysis code,R analysis or figure-generation script,3558
+config/example.env,configuration template,Repository documentation or configuration,572
+install_R_packages.R,repository support,R analysis or figure-generation script,313
+metadata/analysis_dataset_dictionary.csv,variable and weight metadata,"Variable, source or survey-weight mapping",64587
+metadata/analysis_ready_v3_added_variables.csv,variable and weight metadata,"Variable, source or survey-weight mapping",3596
+metadata/analysis_ready_v4_added_variables.csv,variable and weight metadata,"Variable, source or survey-weight mapping",857
+metadata/charls_weight_mapping_2026-09-11.csv,variable and weight metadata,"Variable, source or survey-weight mapping",1816
+metadata/elsa_weight_mapping_2026-09-11.csv,variable and weight metadata,"Variable, source or survey-weight mapping",1407
+metadata/hrs_weight_mapping_2026-09-11.csv,variable and weight metadata,"Variable, source or survey-weight mapping",2007
+metadata/mhas_weight_mapping_2026-09-11.csv,variable and weight metadata,"Variable, source or survey-weight mapping",1363
+metadata/share_weight_mapping_2026-09-11.csv,variable and weight metadata,"Variable, source or survey-weight mapping",1573
+metadata/source_variable_mapping.csv,variable and weight metadata,"Variable, source or survey-weight mapping",30419
+requirements.txt,documentation,Repository documentation or configuration,48
+source_data/README.md,aggregate figure source data,Repository overview and reproducibility boundaries,1138
+source_data/Source_Data_Figure_1_V2.csv,aggregate figure source data,Aggregate non-identifiable data underlying a manuscript figure,163623
+source_data/Source_Data_Figure_2_V2.csv,aggregate figure source data,Aggregate non-identifiable data underlying a manuscript figure,14893
+source_data/Source_Data_Figure_3a.csv,aggregate figure source data,Aggregate non-identifiable data underlying a manuscript figure,149696
+source_data/Source_Data_Figure_3b.csv,aggregate figure source data,Aggregate non-identifiable data underlying a manuscript figure,8946
+source_data/Source_Data_Figure_4a_distribution.csv,aggregate figure source data,Aggregate non-identifiable data underlying a manuscript figure,3401
+source_data/Source_Data_Figure_4b_severity.csv,aggregate figure source data,Aggregate non-identifiable data underlying a manuscript figure,9813
+source_data/Source_Data_Figure_5_correlations.csv,aggregate figure source data,Aggregate non-identifiable data underlying a manuscript figure,236
+source_data/Source_Data_Figure_5_population_configurations.csv,aggregate figure source data,Aggregate non-identifiable data underlying a manuscript figure,4364
+verify_repository.py,repository support,"Python preparation, validation, reporting or verification script",3542

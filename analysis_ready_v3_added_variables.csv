@@ -1,0 +1,34 @@
+﻿variable,definition
+age_main_60_89,Derived implementation field; see build script and analysis-ready report.
+age_extended_50_89,Derived implementation field; see build script and analysis-ready report.
+covid_affected_wave,Derived implementation field; see build script and analysis-ready report.
+post_march_2020_record,Derived implementation field; see build script and analysis-ready report.
+adl5_limitation_free,Six difficulty-based studies only: 1 when all five core ADLs have no difficulty; KLoSA is blank.
+adl5_assistance_free,KLoSA only: 1 when no help is needed in all five core ADLs; never pooled with limitation-free status.
+adl5_limit_severity_group,Derived implementation field; see build script and analysis-ready report.
+ic_cognition_0_100,Derived implementation field; see build script and analysis-ready report.
+ic_psychological_0_100,Derived implementation field; see build script and analysis-ready report.
+ic_sensory_0_100,Derived implementation field; see build script and analysis-ready report.
+ic_locomotion_0_100,Best grip strength percentile anchored to earliest study-country-sex reference; higher is better; no within-wave standardization.
+ic_vitality_0_100,BMI-category capacity proxy rescaled 0-100 using global cut points; higher is better. This is a limited vitality proxy.
+ic_vitality_asian_sensitivity_0_100,Derived implementation field; see build script and analysis-ready report.
+ic_domain_observed_n,Derived implementation field; see build script and analysis-ready report.
+ic_complete_5domains,Derived implementation field; see build script and analysis-ready report.
+ic_composite_equal_0_100,"Equal mean of five 0-100 domain proxies, calculated only when all five are observed."
+rq1_analysis_weight,Derived implementation field; see build script and analysis-ready report.
+rq1_analysis_weight_mean1,Derived implementation field; see build script and analysis-ready report.
+rq1_weight_source,Derived implementation field; see build script and analysis-ready report.
+rq23_analysis_weight,Derived implementation field; see build script and analysis-ready report.
+rq23_analysis_weight_mean1,Derived implementation field; see build script and analysis-ready report.
+rq23_weight_source,Derived implementation field; see build script and analysis-ready report.
+rq23_weight_status,"Whether the IC/physical-measurement analysis weight is verified, descriptive-only, pending linkage, unavailable, or threshold-incompatible."
+rq1_wave_eligible,Derived implementation field; see build script and analysis-ready report.
+rq23_wave_candidate,Derived implementation field; see build script and analysis-ready report.
+eligible_rq1_main,"Age 60-89, sex/outcome observed, verified positive population weight, eligible pre-COVID wave, and >=2 eligible waves for SHARE country."
+eligible_rq1_expanded_50_89,Derived implementation field; see build script and analysis-ready report.
+eligible_rq2_main_mi,RQ2 structural/sample eligibility with verified physical-subsample weight; individual IC missingness may be multiply imputed.
+eligible_rq2_complete_case,RQ2 main eligibility plus all five IC domains observed; sensitivity analysis only.
+eligible_rq3_main_mi,Same structural/sample definition as RQ2 for the wave by IC model.
+eligible_rq3_complete_case,Derived implementation field; see build script and analysis-ready report.
+eligible_lasi_wave1_descriptive,Derived implementation field; see build script and analysis-ready report.
+eligible_klosa_assistance_supplement,Derived implementation field; see build script and analysis-ready report.

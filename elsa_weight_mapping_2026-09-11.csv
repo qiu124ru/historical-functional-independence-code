@@ -1,0 +1,10 @@
+study,wave,main_cross_sectional_weight,longitudinal_weight,nurse_weight,blood_weight,clean_rows,positive_main_weight_n,positive_main_weight_pct,join_key,join_rate,notes
+ELSA,1,w1wgt,not applicable,not available,not available,12099,11391,94.15,idauniq,100.00,Positive weights define weighted core population sample
+ELSA,2,w2wgt,w2wgt,w2wtnur,w2wtbld,9432,8780,93.09,idauniq,100.00,Wave 2 cross-sectional and longitudinal target samples coincide
+ELSA,3,w3xwgt,w3lwgt,not collected,not collected,9766,8655,88.62,idauniq,100.00,Use xwgt for RQ1-RQ3 population comparisons
+ELSA,4,w4xwgt,w4lwgt,w4nurwt,w4bldwt,11050,9805,88.73,idauniq,100.00,Trace each IC measure to core or nurse source
+ELSA,5,w5xwgt,w5lwgt,not collected,not collected,10274,8988,87.48,idauniq,100.00,Use xwgt for RQ1-RQ3 population comparisons
+ELSA,6,w6xwgt,w6lwgt,w6nurwt,w6bldwt,10601,9068,85.54,idauniq,100.00,Trace each IC measure to core or nurse source
+ELSA,7,w7xwgt,w7lwgt,not collected,not collected,9666,8152,84.34,idauniq,100.00,Use xwgt for RQ1-RQ3 population comparisons
+ELSA,8,w8xwgt,w8w1lwgt or w8w4lwgt,w8nurwt or w89nurwt_N,w8bldwt or w89bldwt,8445,7133,84.46,idauniq,100.00,Longitudinal and nurse weight choice depends on base cohort and measurement source
+ELSA,9,w9xwgt,W9W1LWGT or W9W4LWGT,w89nurwt_N,w89bldwt,8736,7200,82.42,idauniq,100.00,Longitudinal and nurse weight choice depends on base cohort and measurement source

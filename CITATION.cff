@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article and the archived software release."
+title: "Code for historical differences in functional independence across ageing populations"
+type: software
+version: 1.0.0
+date-released: 2026-09-18
+authors:
+  - family-names: "Study authors"
+repository-code: "https://REPLACE-WITH-REPOSITORY-URL"
+abstract: "Statistical analysis and figure code for a multicohort study of historical differences in functional independence, intrinsic capacity and limitation severity."
+keywords:
+  - ageing
+  - functional independence
+  - intrinsic capacity
+  - longitudinal studies
+  - standardization
