@@ -70,3 +70,20 @@ The repository contains no local usernames, absolute workstation paths, responde
 ## Citation and licence
 
 Citation metadata are supplied in `CITATION.cff`. Replace the provisional author and manuscript fields before public deposit. A software licence should be selected by the authors or their institution before public release; no licence is asserted by this draft attachment.
+
+## Synthetic demonstration
+
+A self-contained demonstration using entirely simulated person-wave data is provided in `demo/`.
+
+The demo illustrates data validation, weighted descriptive estimates, direct age- and sex-standardization, and generation of summary outputs. All records are simulated and are not derived from CHARLS, ELSA, HRS, MHAS, SHARE, or the manuscript's study participants.
+
+Run from the repository root:
+
+```bash
+Rscript demo/scripts/run_demo.R
+```
+
+The demonstration uses base R and requires no additional R packages. See `demo/README.md` for data descriptions, expected outputs, and limitations.
+
+This demonstration does not reproduce the manuscript's complete multiple-imputation or inferential analysis pipeline.
+

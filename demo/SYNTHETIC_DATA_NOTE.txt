@@ -1,0 +1,10 @@
+Synthetic data generation note
+
+- Random seed: 20261226
+- Synthetic participants at baseline: 500
+- Survey waves: 1, 2, and 3
+- Person-wave records: 1363
+- Unique synthetic participants: 500
+- All identifiers are artificial SIM-prefixed labels.
+- All measurements, outcomes, and weights are generated values.
+- No real participant-level data were used.

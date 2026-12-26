@@ -1,0 +1,10 @@
+SYNTHETIC DEMO — EXPECTED SUMMARY
+All records are simulated; these are not study findings.
+
+Rows: 1363
+Unique synthetic participants: 500
+
+Wave-specific weighted estimates (%):
+Wave 1: n=500, participants=500, weighted ADL-free=79.24, age-sex standardized=78.16
+Wave 2: n=450, participants=450, weighted ADL-free=73.10, age-sex standardized=73.45
+Wave 3: n=413, participants=413, weighted ADL-free=75.34, age-sex standardized=77.33

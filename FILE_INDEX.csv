@@ -66,6 +66,14 @@ build_final_sensitivity_outputs.py,repository configuration,Repository support f
 build_rq2_analysis_bundle.py,repository configuration,Repository support file.,7806
 build_rq3_analysis_bundle.py,repository configuration,Repository support file.,8752
 config/example.env,configuration template,Repository documentation or configuration,572
+demo/.gitignore,demo,Excludes generated demo result files.,19
+demo/DEMO_SHA256SUMS.txt,demo,Integrity manifest for demo files.,648
+demo/README.md,demo,Instructions for the synthetic demonstration.,2880
+demo/SYNTHETIC_DATA_NOTE.txt,demo,Documentation of synthetic data generation.,353
+demo/data/simulated_functional_data.csv,demo,Fully simulated person-wave demonstration dataset.,66851
+demo/expected_output/demo_summary_expected.csv,demo,Expected numerical demo summary.,402
+demo/expected_output/expected_console_summary.txt,demo,Expected demo console output.,434
+demo/scripts/run_demo.R,demo,Standalone base-R demonstration script.,6122
 extract_results7_input.py,repository configuration,Repository support file.,1470
 extract_rq1_main.py,repository configuration,Repository support file.,570
 extract_rq1_sensitivity.py,repository configuration,Repository support file.,1200
