@@ -1,8 +1,9 @@
 path,category,description,size_bytes
-.gitignore,repository support,Repository documentation or configuration,422
+.gitignore,repository support,Repository documentation or configuration,72
 CITATION.cff,documentation,Repository documentation or configuration,658
 CODE_AVAILABILITY.md,documentation,Manuscript-ready Code availability statements,1031
 DATA_REQUIREMENTS.md,documentation,"Dataset products, versions and access requirements",2834
+LICENSE,license,MIT License for the project code.,1068
 README.md,documentation,Repository overview and reproducibility boundaries,5489
 RUNTIME_VERSIONS.txt,documentation,Repository documentation or configuration,316
 RUN_ORDER.md,documentation,Canonical scientific execution order,5912
@@ -61,7 +62,15 @@ analysis/06_limitation_distribution/run_rq6_severity_analysis.R,analysis code,R 
 analysis/07_population_configurations/build_figure5_population_configurations.R,analysis code,R analysis or figure-generation script,8700
 analysis/08_sensitivity/build_final_sensitivity_outputs.py,analysis code,"Python preparation, validation, reporting or verification script",11697
 analysis/08_sensitivity/run_final_missing_sensitivity.R,analysis code,R analysis or figure-generation script,3558
+build_final_sensitivity_outputs.py,repository configuration,Repository support file.,11697
+build_rq2_analysis_bundle.py,repository configuration,Repository support file.,7806
+build_rq3_analysis_bundle.py,repository configuration,Repository support file.,8752
 config/example.env,configuration template,Repository documentation or configuration,572
+extract_results7_input.py,repository configuration,Repository support file.,1470
+extract_rq1_main.py,repository configuration,Repository support file.,570
+extract_rq1_sensitivity.py,repository configuration,Repository support file.,1200
+extract_rq6_severity_input.py,repository configuration,Repository support file.,1431
+gitignore,repository configuration,Repository support file.,72
 install_R_packages.R,repository support,R analysis or figure-generation script,313
 metadata/analysis_dataset_dictionary.csv,variable and weight metadata,"Variable, source or survey-weight mapping",64587
 metadata/analysis_ready_v3_added_variables.csv,variable and weight metadata,"Variable, source or survey-weight mapping",3596

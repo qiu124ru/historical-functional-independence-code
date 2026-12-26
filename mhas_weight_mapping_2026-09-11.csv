@@ -1,6 +1,0 @@
-study,wave,survey_year,harmonized_role,raw_variable,availability_in_clean,positive_n,zero_n,recommended_use,harmonization_rule,notes
-MHAS,1,2001,weight_person_cross_sectional,r1wtresp,15186/15186 matched,13463,1723,Primary person-level wave comparison,Copy without rescaling and retain zero as structural ineligibility,Derived from FACTORI_01; calibrated to age-eligible baseline population
-MHAS,2,2003,weight_person_cross_sectional,r2wtresp,13704/13704 matched,12164,1540,Primary person-level wave comparison,Copy without rescaling and retain zero as structural ineligibility,Derived from FACTORI_03; calibrated to baseline population
-MHAS,3,2012,weight_person_cross_sectional,r3wtresp,15723/15723 matched,14263,1460,Primary person-level wave comparison,Copy without rescaling and retain zero as structural ineligibility,Refresh cohort added; calibrated to population age 50 plus in 2012
-MHAS,4,2015,weight_person_cross_sectional,r4wtresp,14779/14779 matched,14282,497,Primary person-level wave comparison,Copy without rescaling and retain zero as structural ineligibility,Includes Wave-3 refresh cohort
-MHAS,5,2018,weight_person_cross_sectional,r5wtresp,17114/17114 matched,17084,30,Primary person-level wave comparison,Copy without rescaling and retain zero as structural ineligibility,Second refresh cohort added; calibrated to population age 50 plus in 2018

@@ -1,5 +1,0 @@
-variable,type,direction_or_codes,source,rule,intended_use
-education_level_3,categorical,"1=less than upper secondary; 2=upper secondary or vocational; 3=tertiary",education_level_source,"Retain harmonized RAEDUCL codes 1-3; other values missing",Table 1 descriptive characteristic
-education_level_3_label,text,"less_than_upper_secondary; upper_secondary_or_vocational; tertiary",education_level_3,Attach explicit English label to each valid education code,Table 1 display label
-married_or_partnered,binary,"1=married or partnered; 0=not married or partnered",marital_status_source,"1/2/3 -> 1; 4/5/7/8 -> 0; 9 and missing -> missing",Table 1 descriptive characteristic
-married_or_partnered_label,text,"married_or_partnered; not_married_or_partnered",married_or_partnered,Attach explicit English label to each valid partner-status code,Table 1 display label
