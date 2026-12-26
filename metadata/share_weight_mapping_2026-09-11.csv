@@ -1,0 +1,8 @@
+study,wave,approx_year,harmonized_role,raw_variable,matched_rows,positive_weight_n,recommended_use,design_fields,notes
+SHARE,1,2004-2005,weight_person_cross_sectional,cciw_w1,30416,29198,Primary person-level wave comparison,"dw_w1;psu;stratum1;stratum2;country",Weights are country-specific; missing weights retained
+SHARE,2,2006-2007,weight_person_cross_sectional,cciw_w2,37132,35939,Primary person-level wave comparison,"dw_w2;psu;stratum1;stratum2;country",Weights are country-specific; missing weights retained
+SHARE,4,2011-2012,weight_person_cross_sectional,cciw_w4,57982,56357,Primary person-level wave comparison,"dw_w4;psu;stratum1;stratum2;country",Wave 3 SHARELIFE is not a regular health interview wave
+SHARE,5,2013,weight_person_cross_sectional,cciw_w5,66038,64673,Primary person-level wave comparison,"dw_w5;psu;stratum1;stratum2;country",Weights are country-specific
+SHARE,6,2015,weight_person_cross_sectional,cciw_w6,68055,66850,Primary person-level wave comparison,"dw_w6;psu;stratum1;stratum2;country",Weights are country-specific
+SHARE,7,2017,weight_person_cross_sectional,cciw_w7_REG,13948,13921,Regular-interview health and function analyses,"dw_w7;psu;stratum1;stratum2;country",Do not use SHARELIFE-only weight; generic cciw_w7 numerically covers the same retained regular sample but REG is explicit
+SHARE,8,2019-2020,weight_person_cross_sectional,cciw_w8_main,53695,53196,Main-interview health and function analyses,"dw_w8;psu;stratum1;stratum2;country",Do not substitute main-plus-COVID weight unless restricting to linked COVID survey participants
