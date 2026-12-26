@@ -6,7 +6,7 @@ version: 1.0.0
 date-released: 2026-09-18
 authors:
   - family-names: "Study authors"
-repository-code: "https://REPLACE-WITH-REPOSITORY-URL"
+repository-code: "https://github.com/qiu124ru/historical-functional-independence-code"
 abstract: "Statistical analysis and figure code for a multicohort study of historical differences in functional independence, intrinsic capacity and limitation severity."
 keywords:
   - ageing
