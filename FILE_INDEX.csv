@@ -1,6 +1,6 @@
 path,category,description,size_bytes
 .gitignore,repository support,Repository documentation or configuration,72
-CITATION.cff,documentation,Repository documentation or configuration,658
+CITATION.cff,documentation,Repository documentation or configuration,690
 CODE_AVAILABILITY.md,documentation,Manuscript-ready Code availability statements,1031
 DATA_REQUIREMENTS.md,documentation,"Dataset products, versions and access requirements",2834
 LICENSE,license,MIT License for the project code.,1068
