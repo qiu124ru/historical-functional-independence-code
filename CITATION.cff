@@ -5,7 +5,23 @@ type: software
 version: 1.0.0
 date-released: 2026-09-18
 authors:
-  - family-names: "Study authors"
+  - family-names: "Qiu"
+    given-names: "Ruxia"
+    affiliation: "Xiangya School of Nursing, Central South University, Changsha, China"
+
+  - family-names: "Dong"
+    given-names: "Yangyang"
+    affiliation: "Florence Nightingale Faculty of Nursing, Midwifery & Palliative Care, King's College London, London, United Kingdom"
+
+  - family-names: "Wu"
+    given-names: "Xi Vivien"
+    affiliation: "Alice Lee Centre for Nursing Studies, Yong Loo Lin School of Medicine, National University of Singapore, Singapore"
+    email: "vivien.wu@nus.edu.sg"
+
+  - family-names: "Feng"
+    given-names: "Hui"
+    affiliation: "Xiangya School of Nursing, Central South University, Changsha, China"
+    email: "feng.hui@csu.edu.cn"
 repository-code: "https://github.com/qiu124ru/historical-functional-independence-code"
 abstract: "Statistical analysis and figure code for a multicohort study of historical differences in functional independence, intrinsic capacity and limitation severity."
 keywords:
